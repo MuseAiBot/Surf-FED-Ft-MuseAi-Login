@@ -1,3 +1,14 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=Surf-FED-Ft-MuseAi-Login&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Surf-FED-Ft-MuseAi-Login banner" />
+# Surf-FED-Ft-MuseAi-Login
+> New in v1.1.0 — Extension support! Surf FED can now load Chrome-style extensions (Manifest V2/V3). See EXTENSIONS.md for the full guide, or click the 🧩 button in the toolbar to open the Extensions Manager. Three built-in example extensions are included (Ad Blocker, Dark Reader, Page Info).
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
+</div>
+
+---
+
 <img width="1329" height="725" alt="Screenshot 2026-10-31 102202" src="https://github.com/user-attachments/assets/9940a5eb-84c8-488e-8832-5a5719e2693d" />
 
 # Electron Browser (starter)
