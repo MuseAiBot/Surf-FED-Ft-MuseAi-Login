@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: Surf-FED-Ft-MuseAi-Login
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "New in v1.1.0 — Extension support! Surf FED can now load Chrome-style extensions (Manifest V2/V3). See EXTENSIONS.md for the full guide, or click the 🧩 button in the toolbar to open the Extensions Manager. Three built-in example extensions are included (Ad Blocker, Dark Reader, Page Info)."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/Surf-FED-Ft-MuseAi-Login"
+url: "https://museaibot.github.io/Surf-FED-Ft-MuseAi-Login/"
+license: MIT
+keywords:
+  - browser
+  - electron
+  - extensions
+  - surf-fed
+  - museai
+  - museaiagent
+  - museaiagentic
+  - museaiagents
