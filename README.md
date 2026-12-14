@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=Surf-FED-Ft-MuseAi-Login&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Surf-FED-Ft-MuseAi-Login banner" />
+
 # Surf-FED-Ft-MuseAi-Login
 
 ![Surf-FED-Ft-MuseAi-Login](assets/hero.svg)
